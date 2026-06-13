@@ -1,0 +1,13 @@
+#!/bin/bash
+# SUPERFETCH Configuration
+# Copy this file to ~/.config/superfetch/config.sh and edit as needed
+
+SHOW_ASCII=true
+SHOW_USER=true
+SHOW_HOSTNAME=true
+SHOW_KERNEL=true
+SHOW_RUNNINGPROGRAMS=true
+SHOW_RAM=true
+SHOW_MEMORY=true
+SHOW_DISTRO=true
+
